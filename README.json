@@ -21,7 +21,7 @@
                 "open_issues": 236,
                 "owner": "charmbracelet",
                 "repo": "bubbletea",
-                "stars": 45905,
+                "stars": 45914,
                 "topics": [
                   "cli",
                   "elm-architecture",
@@ -51,7 +51,7 @@
                 "open_issues": 13,
                 "owner": "makew0rld",
                 "repo": "amfora",
-                "stars": 1364,
+                "stars": 1365,
                 "topics": [
                   "browser",
                   "gemini",
@@ -332,7 +332,7 @@
                     "open_issues": 104,
                     "owner": "AgregoreWeb",
                     "repo": "agregore-browser",
-                    "stars": 929,
+                    "stars": 928,
                     "topics": [
                       "browser",
                       "decentralization",
@@ -732,7 +732,7 @@
             "language": "Go",
             "license": "ISC",
             "last_commit": "2026-04-21T19:53:38Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "makew0rld",
             "repo": "go-gemini",
             "stars": 71,
@@ -1315,7 +1315,7 @@
             "language": "Rust",
             "license": "Apache-2.0",
             "last_commit": "2026-11-25T21:53:15Z",
-            "open_issues": 8,
+            "open_issues": 10,
             "owner": "mbrubeck",
             "repo": "agate",
             "stars": 753,
@@ -3193,11 +3193,11 @@
                 "id": 53632140,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-27T17:40:23Z",
-                "open_issues": 908,
+                "last_commit": "2026-11-28T00:22:28Z",
+                "open_issues": 907,
                 "owner": "micro-editor",
                 "repo": "micro",
-                "stars": 29987,
+                "stars": 29998,
                 "topics": [
                   "command-line",
                   "cross-platform",
@@ -3336,7 +3336,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:33:03.604Z",
+    "last_updated": "2026-11-28T21:36:41.844Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome things regarding the gemini protocol ecosystem.",
@@ -3348,7 +3348,7 @@
       "open_issues": 7,
       "owner": "kr1sp1n",
       "repo": "awesome-gemini",
-      "stars": 1577,
+      "stars": 1576,
       "topics": [
         "awesome",
         "awesome-list",
