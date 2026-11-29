@@ -21,7 +21,7 @@
                 "open_issues": 236,
                 "owner": "charmbracelet",
                 "repo": "bubbletea",
-                "stars": 45914,
+                "stars": 45930,
                 "topics": [
                   "cli",
                   "elm-architecture",
@@ -328,7 +328,7 @@
                     "id": 271903277,
                     "language": "JavaScript",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-07-13T14:45:15Z",
+                    "last_commit": "2026-11-29T17:34:30Z",
                     "open_issues": 104,
                     "owner": "AgregoreWeb",
                     "repo": "agregore-browser",
@@ -735,7 +735,7 @@
             "open_issues": 1,
             "owner": "makew0rld",
             "repo": "go-gemini",
-            "stars": 71,
+            "stars": 72,
             "topics": [
               "client",
               "gemini",
@@ -3193,11 +3193,11 @@
                 "id": 53632140,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-28T00:22:28Z",
-                "open_issues": 907,
+                "last_commit": "2026-11-29T00:24:57Z",
+                "open_issues": 910,
                 "owner": "micro-editor",
                 "repo": "micro",
-                "stars": 29998,
+                "stars": 30013,
                 "topics": [
                   "command-line",
                   "cross-platform",
@@ -3336,7 +3336,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:36:41.844Z",
+    "last_updated": "2026-11-29T21:36:59.443Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome things regarding the gemini protocol ecosystem.",
@@ -3348,7 +3348,7 @@
       "open_issues": 7,
       "owner": "kr1sp1n",
       "repo": "awesome-gemini",
-      "stars": 1576,
+      "stars": 1577,
       "topics": [
         "awesome",
         "awesome-list",
