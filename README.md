@@ -48,7 +48,7 @@ Repo mirrors:
 
 ### Terminal
 
-* [gembro](https://git.sr.ht/~rafael/gembro) (Go) - gemini client using [Bubble Tea](https://github.com/charmbracelet/bubbletea) ⭐ 45,948 | 🐛 236 | 🌐 Go | 📅 2026-11-30.
+* [gembro](https://git.sr.ht/~rafael/gembro) (Go) - gemini client using [Bubble Tea](https://github.com/charmbracelet/bubbletea) ⭐ 45,967 | 🐛 240 | 🌐 Go | 📅 2026-12-02.
 * [Amfora](https://github.com/makeworld-the-better-one/amfora) ⭐ 1,365 | 🐛 13 | 🌐 Go | 📅 2026-10-01 (Go) - "fancy" terminal client. In [maintenance mode](https://www.makeworld.space/2023/08/bye_gemini.html).
 * [ncgopher](https://github.com/jansc/ncgopher) ⭐ 235 | 🐛 6 | 🌐 Rust | 📅 2026-11-30 (Rust) - gopher and gemini client for the modern internet.
 * [gmi100](https://github.com/ir33k/gmi100) ⭐ 85 | 🐛 1 | 🌐 C | 📅 2024-10-29 (C) - CLI Gemini client written in 100 lines of ANSI C.
@@ -98,7 +98,7 @@ Repo mirrors:
 * [Molasses](https://github.com/jjsimpso/molasses) ⭐ 36 | 🐛 2 | 🌐 Racket | 📅 2026-07-05 (Racket) - full-featured graphical Gopher and Gemini client with tabs.
 * [Fossil](https://github.com/koyuspace/fossil) ⚠️ Archived (Vala) - GTK3 Gemini browser written in Vala for desktop and mobile.
 * [Yoda](https://github.com/YGGverse/Yoda) ⭐ 26 | 🐛 8 | 🌐 Rust | 📅 2026-10-08 (Rust) - GTK 4 / Libadwaita client written in Rust.
-* [eGemi](https://github.com/nfnitloop/egemi) ⭐ 6 | 🐛 4 | 🌐 Rust | 📅 2025-08-17 (Rust) - Read gemtext and other plaintexts via `gemini://` *and* `https://`. (uses [egui](https://github.com/emilk/egui) ⭐ 32,591 | 🐛 1,182 | 🌐 Rust | 📅 2026-11-30)
+* [eGemi](https://github.com/nfnitloop/egemi) ⭐ 6 | 🐛 4 | 🌐 Rust | 📅 2025-08-17 (Rust) - Read gemtext and other plaintexts via `gemini://` *and* `https://`. (uses [egui](https://github.com/emilk/egui) ⭐ 32,610 | 🐛 1,174 | 🌐 Rust | 📅 2026-12-02)
 * [spacewar](https://github.com/ResonAtom/spacewar) ⭐ 3 | 🐛 0 | 🌐 JavaScript | 📅 2020-08-24 (Electron.js) - EXPERIMENTAL and UNSTABLE Gemini browser running on Electron.
 * [Alrisha](https://git.sr.ht/~fabrixxm/alrisha) (QML) - QML-based Gemini client.
 * [Castor](https://git.sr.ht/~julienxx/castor) (Rust) - graphical Gemini client using GTK.
@@ -154,12 +154,12 @@ Repo mirrors:
 * [gemclient](https://github.com/Koshroy/gemclient) ⭐ 15 | 🐛 0 | 🌐 Nim | 📅 2021-10-30 (Nim) - rich client library for the Gemini Protocol.
 * [SmolNetSharp](https://github.com/LukeEmmet/SmolNetSharp) ⭐ 14 | 🐛 0 | 🌐 C# | 📅 2022-07-23 (C#) - cross platform .NET (core/framework) client library for building Gemini and Gopher clients
 * [kaksik](https://github.com/sergetymo/kaksik) ⭐ 12 | 🐛 3 | 🌐 TypeScript | 📅 2024-05-19 (Deno/TypeScript) - middleware library for building server applications.
-* [dremini](https://github.com/marty1885/dremini) ⭐ 11 | 🐛 0 | 🌐 C++ | 📅 2026-11-25 (C++) - Highly concurrent C++ Gemini server and client library
+* [dremini](https://github.com/marty1885/dremini) ⭐ 11 | 🐛 0 | 🌐 C++ | 📅 2026-12-02 (C++) - Highly concurrent C++ Gemini server and client library
 * [gmir](https://github.com/codesoap/gmir) ⭐ 10 | 🐛 0 | 🌐 Go | 📅 2024-11-09 (Go) - A reader for gmi files
+* [gemax](https://github.com/ninedraft/gemax) ⭐ 10 | 🐛 3 | 🌐 Go | 📅 2026-11-30 (Go) - a golang gemini stack, inspired by go STD http library.
 * [gemini](https://github.com/kulak/gemini) ⭐ 9 | 🐛 0 | 🌐 Go | 📅 2024-10-17 (Go) - Server side Gemini protocol + Titan protocol implementation that matches standard GO http API.
 * [warmuuh/jemini](https://github.com/warmuuh/jemini/tree/main/gemini-client) ⭐ 9 | 🐛 0 | 🌐 Java | 📅 2021-04-23(Java) - reactive gemini-client, part of jemini-project
 * [Opal](https://github.com/aschuhardt/Opal) ⭐ 9 | 🐛 0 | 🌐 C# | 📅 2024-01-06 (C#) - Gemini client library targeting .NET Standard 2.0.  Built-in support for TOFU and client certificates.
-* [gemax](https://github.com/ninedraft/gemax) ⭐ 9 | 🐛 3 | 🌐 Go | 📅 2026-11-30 (Go) - a golang gemini stack, inspired by go STD http library.
 * [geminic](https://github.com/WarpEngineer/geminic) ⭐ 7 | 🐛 0 | 🌐 Erlang | 📅 2021-07-01 (Erlang) - An Erlang library for building Gemini protocol clients.
 * [phos](https://github.com/omar-polo/phos) ⭐ 5 | 🐛 1 | 🌐 Common Lisp | 📅 2025-10-07 (Common Lisp) - Gemini client library and experimental GUI
 * [cuipod](https://github.com/aegis-dev/cuipod) ⭐ 4 | 🐛 0 | 🌐 C# | 📅 2021-12-15 (C#) - Simple yet flexible framework for Gemini protocol server.
@@ -189,7 +189,7 @@ Repo mirrors:
 
 ## Servers
 
-* [Agate](https://github.com/mbrubeck/agate) ⭐ 753 | 🐛 10 | 🌐 Rust | 📅 2026-11-25 (Rust) - simple Gemini server for static files.
+* [Agate](https://github.com/mbrubeck/agate) ⭐ 754 | 🐛 10 | 🌐 Rust | 📅 2026-11-25 (Rust) - simple Gemini server for static files.
 * [Jetforce](https://github.com/michael-lazar/jetforce) ⭐ 220 | 🐛 7 | 🌐 Python | 📅 2026-08-25 (Python) - built-in static file server with support for gemini directories and CGI scripts.
 * [gmid](https://github.com/omar-polo/gmid) ⭐ 125 | 🐛 14 | 🌐 C | 📅 2026-10-26 (C) - simple and secure Gemini server.
 * [a-h/gemini](https://github.com/a-h/gemini) ⭐ 53 | 🐛 2 | 🌐 Go | 📅 2025-04-21 (Go) - Server for Linux, Mac, Raspberry Pi. Supports SNI for multiple domains on the same server, has Docker image.
@@ -306,7 +306,7 @@ Repo mirrors:
 * [gloggery](https://github.com/kconner/gloggery) ⭐ 33 | 🐛 1 | 🌐 Go | 📅 2026-02-21 (Go) - basic static site generator for blogs in Gemini.
 * [Hugo-2-Gopher-and-Gemini](https://github.com/mkamarin/Hugo-2-Gopher-and-Gemini) ⭐ 33 | 🐛 0 | 🌐 Python | 📅 2026-04-07 (Python) - A Hugo theme to convert a Hugo site to Gemini or Gopher.
 * [Gemini Diagnostics](https://github.com/michael-lazar/gemini-diagnostics) ⭐ 27 | 🐛 3 | 🌐 Python | 📅 2022-07-22 - A torture test for gemini servers
-* [astroget](https://github.com/zzo38/scorpion/blob/trunk/astroget.c) ⭐ 25 | 🐛 1 | 🌐 C | 📅 2026-10-19 (C) - Command line tool to download and upload files from Gemini, Gopher, Scorpion, and Spartan servers.
+* [astroget](https://github.com/zzo38/scorpion/blob/trunk/astroget.c) ⭐ 25 | 🐛 1 | 🌐 C | 📅 2026-12-02 (C) - Command line tool to download and upload files from Gemini, Gopher, Scorpion, and Spartan servers.
 * [gempost](https://github.com/justlark/gempost) ⭐ 18 | 🐛 2 | 🌐 Rust | 📅 2024-05-04 (Rust) - Simple static site generator for Gemini blogs.
 * [gemmit](https://github.com/t-900-a/gemmit) ⭐ 8 | 🐛 0 | 🌐 Go | 📅 2021-04-20 (Go) - social news aggregation and web content rating website for the gemini protocol.
 * [Gopher-and-Gemini-Walker](https://github.com/mkamarin/Gopher-and-Gemini-Walker) ⭐ 7 | 🐛 0 | 🌐 Python | 📅 2023-01-29 (Python) - Terminal client (without network connectivity) to navigate a folder structure containing a Gemini capsule or Gopher hole.
@@ -360,7 +360,7 @@ Repo mirrors:
 
 ### Syntax Highlighting
 
-* [gemini.yml](https://github.com/zyedidia/micro/blob/master/runtime/syntax/gemini.yaml) ⭐ 30,033 | 🐛 910 | 🌐 Go | 📅 2026-12-01 - text/gemini syntax highlighting for micro.
+* [gemini.yml](https://github.com/zyedidia/micro/blob/master/runtime/syntax/gemini.yaml) ⭐ 30,050 | 🐛 912 | 🌐 Go | 📅 2026-12-02 - text/gemini syntax highlighting for micro.
 * [language\_gmi](https://github.com/lite-xl/lite-xl-plugins/blob/master/plugins/language_gmi.lua) ⭐ 526 | 🐛 128 | 🌐 Lua | 📅 2026-10-12 - gemtext syntax highlighting for lite-xl
 * [gemini.kak](https://github.com/kakoune-editor/kakoune-extra-filetypes/blob/master/rc/gemini.kak) ⭐ 30 | 🐛 2 | 🌐 Makefile | 📅 2021-08-06 - text/gemini syntax highlighting for kakoune.
 * [gemini.sublime-syntax](https://github.com/adiabatic/gemini.sublime-syntax) ⭐ 10 | 🐛 0 | 🌐 Shell | 📅 2025-10-06 - text/gemini syntax highlighting for bat (and maybe Sublime Text).
@@ -390,4 +390,4 @@ Repo mirrors:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._

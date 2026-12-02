@@ -17,11 +17,11 @@
                 "id": 233130089,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-30T17:18:06Z",
-                "open_issues": 236,
+                "last_commit": "2026-12-02T07:58:15Z",
+                "open_issues": 240,
                 "owner": "charmbracelet",
                 "repo": "bubbletea",
-                "stars": 45948,
+                "stars": 45967,
                 "topics": [
                   "cli",
                   "elm-architecture",
@@ -917,7 +917,7 @@
             "id": 409219050,
             "language": "C++",
             "license": "MIT",
-            "last_commit": "2026-11-25T07:56:51Z",
+            "last_commit": "2026-12-02T03:02:52Z",
             "open_issues": 0,
             "owner": "marty1885",
             "repo": "dremini",
@@ -959,6 +959,35 @@
               "gmi",
               "pager",
               "reader"
+            ]
+          },
+          "first_seen": "2026-08-28T23:28:25.429Z"
+        },
+        {
+          "node_type": "item",
+          "title": "gemax",
+          "description": "(Go) - a golang gemini stack, inspired by go STD http library.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "gemini N+2 protocol implementation",
+            "homepage": "https://pkg.go.dev/github.com/ninedraft/gemax",
+            "id": 347434836,
+            "language": "Go",
+            "license": "MIT",
+            "last_commit": "2026-11-30T15:37:08Z",
+            "open_issues": 3,
+            "owner": "ninedraft",
+            "repo": "gemax",
+            "stars": 10,
+            "topics": [
+              "gemini",
+              "go",
+              "golang",
+              "library",
+              "mit-license",
+              "network",
+              "server"
             ]
           },
           "first_seen": "2026-08-28T23:28:25.429Z"
@@ -1036,35 +1065,6 @@
               "smolnet",
               "titan",
               "titan-protocol"
-            ]
-          },
-          "first_seen": "2026-08-28T23:28:25.429Z"
-        },
-        {
-          "node_type": "item",
-          "title": "gemax",
-          "description": "(Go) - a golang gemini stack, inspired by go STD http library.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "gemini N+2 protocol implementation",
-            "homepage": "https://pkg.go.dev/github.com/ninedraft/gemax",
-            "id": 347434836,
-            "language": "Go",
-            "license": "MIT",
-            "last_commit": "2026-11-30T15:37:08Z",
-            "open_issues": 3,
-            "owner": "ninedraft",
-            "repo": "gemax",
-            "stars": 9,
-            "topics": [
-              "gemini",
-              "go",
-              "golang",
-              "library",
-              "mit-license",
-              "network",
-              "server"
             ]
           },
           "first_seen": "2026-08-28T23:28:25.429Z"
@@ -1318,7 +1318,7 @@
             "open_issues": 10,
             "owner": "mbrubeck",
             "repo": "agate",
-            "stars": 753,
+            "stars": 754,
             "topics": []
           },
           "first_seen": "2026-08-28T23:28:25.429Z"
@@ -2711,7 +2711,7 @@
             "id": 737636998,
             "language": "C",
             "license": null,
-            "last_commit": "2026-10-19T16:46:13Z",
+            "last_commit": "2026-12-02T02:29:37Z",
             "open_issues": 1,
             "owner": "zzo38",
             "repo": "scorpion",
@@ -3193,11 +3193,11 @@
                 "id": 53632140,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-12-01T00:29:52Z",
-                "open_issues": 910,
+                "last_commit": "2026-12-02T00:27:52Z",
+                "open_issues": 912,
                 "owner": "micro-editor",
                 "repo": "micro",
-                "stars": 30033,
+                "stars": 30050,
                 "topics": [
                   "command-line",
                   "cross-platform",
@@ -3336,7 +3336,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:30:51.777Z",
+    "last_updated": "2026-12-02T12:18:48.870Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome things regarding the gemini protocol ecosystem.",
@@ -3345,10 +3345,10 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-11-05T08:21:17Z",
-      "open_issues": 7,
+      "open_issues": 8,
       "owner": "kr1sp1n",
       "repo": "awesome-gemini",
-      "stars": 1577,
+      "stars": 1578,
       "topics": [
         "awesome",
         "awesome-list",
